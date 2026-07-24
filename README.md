@@ -18,6 +18,25 @@ AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing
 * **AI Receipt Processing Service** – FastAPI-based application for OCR, document processing, embeddings, and structured AI extraction.
 * Infrastructure automation using Terraform, AWS CDK, and CloudFormation.
 
+# AI Receipt Processing Platform
+
+> Extract data from receipts using OCR and Generative AI.
+
+## 🔗 Live Demo
+
+👉 **https://buildweek.receiptbrain.app.blue-horizon.uk/**
+
+## ✨ Features
+
+- Upload receipt images or PDFs
+- OCR text extraction
+- AI-powered structured data extraction
+- Expense categorization
+- Secure authentication
+- PostgreSQL storage
+- AWS serverless backend
+  
+
 ## ☁️ AWS Certifications
 
 * AWS Certified AI Practitioner
