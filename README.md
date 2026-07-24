@@ -34,10 +34,8 @@ AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing
 
 ## 🤝 Let's Connect
 
-* LinkedIn: *https://www.linkedin.com/in/sandhya19/*
+* LinkedIn: **https://www.linkedin.com/in/sandhya19/**
 * Email: **[sand.ash19@gmail.com](mailto:sand.ash19@gmail.com)**
-
-![GitLab Contributor Stats](https://contributors.gitlab.com/users/sandhya191/banner.svg)
 
 
 ![GitLab Contributor Stats](https://contributors.gitlab.com/users/sandhya191/banner.svg)
