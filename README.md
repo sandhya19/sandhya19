@@ -1,9 +1,44 @@
-- 👋 Hi, I’m @sandhya19
-- 👀 I’m interested in developing code and exploring AWS
-- 🌱 I’m currently learning AWS cdk and python.
-- 💞️ I’m looking to collaborate on building projects in python and AWS cdk
-- 📫 How to reach me 
-      sand.ash19@gmail.com
+
+- # Hi, I'm Sandhya 👋
+
+AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing, deploying, and operating production workloads on AWS. I enjoy building scalable cloud applications using Python, FastAPI, serverless technologies, and Infrastructure as Code.
+
+## 🔧 Technical Interests
+
+* AWS Cloud & Serverless Architecture
+* Python & FastAPI Development
+* Infrastructure as Code (Terraform, AWS CDK, CloudFormation)
+* Event-driven Microservices
+* DevOps & CI/CD Automation
+* Generative AI Applications on AWS
+
+## 🚀 Featured Projects
+
+* **Travel Quote Processing Platform** – Event-driven serverless application using API Gateway, Lambda, EventBridge, Step Functions, SQS, DynamoDB, and Terraform.
+* **AI Receipt Processing Service** – FastAPI-based application for OCR, document processing, embeddings, and structured AI extraction.
+* Infrastructure automation using Terraform, AWS CDK, and CloudFormation.
+
+## ☁️ AWS Certifications
+
+* AWS Certified AI Practitioner
+* AWS Certified Developer – Associate
+* AWS Certified Solutions Architect – Associate
+* AWS Certified SysOps Administrator – Associate
+
+## 🌱 Currently Exploring
+
+* Advanced AWS CDK patterns
+* AI-powered software engineering
+* Cloud-native microservices and distributed systems
+* Open-source contributions
+
+## 🤝 Let's Connect
+
+* LinkedIn: *https://www.linkedin.com/in/sandhya19/*
+* Email: **[sand.ash19@gmail.com](mailto:sand.ash19@gmail.com)**
+
+![GitLab Contributor Stats](https://contributors.gitlab.com/users/sandhya191/banner.svg)
+
 
 ![GitLab Contributor Stats](https://contributors.gitlab.com/users/sandhya191/banner.svg)
 
