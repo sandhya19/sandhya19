@@ -2,6 +2,7 @@
 - # Hi, I'm Sandhya 👋
 
 Slough / London, UK • Full UK Right to Work (No Sponsorship Required)
+
 AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing, deploying, and operating production workloads on AWS. I enjoy building scalable cloud applications using Python, FastAPI, serverless technologies, and Infrastructure as Code.
 
 
@@ -28,7 +29,9 @@ Watch a full end-to-end walkthrough of the AI Receipt & Document Processing Plat
 
 👉 **[Watch the Video Walkthrough](https://youtu.be/y1w3cqEqrow?si=wqMaM03cJbKkR6HE)**
 
-*(Note: Live cloud hosting has been spun down post-demo to optimise idle cloud costs—see the video walkthrough above and full source code in [`https://github.com/sandhya19/ai-expense-dashboard.git`])*
+*(Note: Live cloud hosting has been spun down post-demo to optimise idle cloud costs—see the video walkthrough above and full source code in 
+
+[`https://github.com/sandhya19/ai-expense-dashboard.git`])*
 
 
 ## ✨ Features
