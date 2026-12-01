@@ -30,8 +30,8 @@ Watch a full end-to-end walkthrough of the AI Receipt & Document Processing Plat
 👉 **[Watch the Video Walkthrough](https://youtu.be/y1w3cqEqrow?si=wqMaM03cJbKkR6HE)**
 
 *(Note: Live cloud hosting has been spun down post-demo to optimise idle cloud costs—see the video walkthrough above and full source code in 
+ **[ai-expense-dashboard](https://github.com/sandhya19/ai-expense-dashboard.git)**
 
-[`https://github.com/sandhya19/ai-expense-dashboard.git`])*
 
 
 ## ✨ Features
