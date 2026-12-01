@@ -40,9 +40,6 @@ AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing
 ## ☁️ AWS Certifications
 
 * AWS Certified AI Practitioner
-* AWS Certified Developer – Associate
-* AWS Certified Solutions Architect – Associate
-* AWS Certified SysOps Administrator – Associate
 
 ## 🌱 Currently Exploring
 
