@@ -3,6 +3,7 @@
 
 AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing, deploying, and operating production workloads on AWS. I enjoy building scalable cloud applications using Python, FastAPI, serverless technologies, and Infrastructure as Code.
 
+
 ## 🔧 Technical Interests
 
 * AWS Cloud & Serverless Architecture
@@ -14,7 +15,6 @@ AWS Cloud Engineer with 13+ years of IT experience, including 6+ years designing
 
 ## 🚀 Featured Projects
 
-* **Travel Quote Processing Platform** – Event-driven serverless application using API Gateway, Lambda, EventBridge, Step Functions, SQS, DynamoDB, and Terraform.
 * **AI Receipt Processing Service** – FastAPI-based application for OCR, document processing, embeddings, and structured AI extraction.
 * Infrastructure automation using Terraform, AWS CDK, and CloudFormation.
 
